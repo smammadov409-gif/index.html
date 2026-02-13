@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volt Core | Sovereign Independence</title>
+    <style>
+        /* Tasarım Temelleri */
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        /* Siyah-Beyaz Karışımı Logo */
+        .logo-container {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .volt-logo {
+            font-size: 150px;
+            font-family: 'Impact', sans-serif;
+            display: inline-block;
+            background: linear-gradient(to bottom, #ffffff 50%, #000000 50%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            border: 5px solid #ffffff;
+            padding: 0 40px;
+            letter-spacing: -10px;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+        }
+
+        h1, h2 {
+            font-family: 'Consolas', monospace;
+            text-transform: uppercase;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-top: 50px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #cccccc;
+        }
+
+        .code-box {
+            background: #111111;
+            border: 1px solid #ffffff;
+            padding: 25px;
+            font-family: 'Consolas', monospace;
+            margin: 30px 0;
+            position: relative;
+            overflow-x: auto;
+        }
+
+        .feature-item {
+            margin-bottom: 25px;
+            border-left: 2px solid #ffffff;
+            padding-left: 20px;
+        }
+
+        .feature-item strong {
+            display: block;
+            font-size: 22px;
+            color: #ffffff;
+        }
+
+        footer {
+            margin-top: 100px;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+            border-top: 1px solid #222;
+            padding: 40px;
+        }
+
+        /* Seçim Rengi */
+        ::selection {
+            background: #ffffff;
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo-container">
+        <div class="volt-logo">V</div>
+        <p style="margin-top: 20px; font-family: 'Consolas'; color: #fff;">VOLT CORE INDEPENDENT ENGINE</p>
+    </div>
+
+    <section>
+        <h1>// Sovereign Power</h1>
+        <p>Volt is a standalone, native execution environment designed for high-performance computing and geometric rendering. It breaks the chains of interpreted languages, offering a pure binary experience. No Python, no virtual machines, just direct hardware communication.</p>
+    </section>
+
+    <section>
+        <h1>// Core Capabilities</h1>
+        
+        <div class="feature-item">
+            <strong>Native Binary Execution</strong>
+            VoltCore.exe operates as a sovereign entity. It processes .vt scripts directly through its internal kernel, ensuring 0% dependency on external runtimes.
+        </div>
+
+        <div class="feature-item">
+            <strong>Universal Geometry Engine</strong>
+            The engine features a built-in vector rendering pipeline capable of projecting complex 3D and 2D geometries with full RGB color support at the core level.
+        </div>
+
+        <div class="feature-item">
+            <strong>Direct Event Interfacing</strong>
+            Real-time hooks for peripheral inputs allow developers to map hardware events (Mouse/Keyboard) directly to engine functions with minimal latency.
+        </div>
+    </section>
+
+    <section>
+        <h1>// Command Interface</h1>
+        <p>The Volt Command Line Interface (CLI) provides absolute control over the execution environment.</p>
+        <div class="code-box">
+            > .\VoltCore.exe run main.vt<br>
+            > [STATUS]: Kernel Initialized...<br>
+            > [RENDER]: Geometry Pipeline Active...<br>
+            > [EVENT]: Mouse/Keyboard Hooks Secured...
+        </div>
+    </section>
+
+    <section>
+        <h1>// VASM Scripting Language</h1>
+        <p>Volt uses the VASM (Volt Assembly-style Markup) language for direct kernel instructions.</p>
+        <div class="code-box">
+            vt.initialize()<br>
+            volt.hide_logo()<br>
+            volt.draw(shape: "cube", color: "#ffffff")<br>
+            volt.bind_key("A", "SYSTEM_OVERRIDE")
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 VOLT EMPIRE. STANDALONE. INDEPENDENT. SECURE.
+    </footer>
+</div>
+
+</body>
+</html>
